@@ -1,0 +1,131 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. UX & Polish — fix title, remove dead files": [
+      {
+        "executionId": "5e8d6a37-ddb7-4198-9ebd-96b05eeb38b1",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796131112518
+      },
+      {
+        "executionId": "5e8d6a37-ddb7-4198-9ebd-96b05eeb38b1",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796131168111
+      }
+    ],
+    "2.1 Add font constants and Tamil name arrays inside `createMarketScene` in `src/market3d.js`": [
+      {
+        "executionId": "3d69cf7c-6ebe-4797-9e74-80bdd2773738",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796132150098
+      },
+      {
+        "executionId": "3d69cf7c-6ebe-4797-9e74-80bdd2773738",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796133183867
+      }
+    ],
+    "2.2 Add `loadTamilFont()` async helper inside `createMarketScene` in `src/market3d.js`": [
+      {
+        "executionId": "3d69cf7c-6ebe-4797-9e74-80bdd2773738",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796133189490
+      }
+    ],
+    "2.3 Extract sign canvas drawing into `createSignTexture(index, tamilAvailable)` inside `createMarketScene` in `src/market3d.js`": [
+      {
+        "executionId": "3d69cf7c-6ebe-4797-9e74-80bdd2773738",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796133194773
+      }
+    ],
+    "2.4 Wrap stall construction in `buildScene()` and await `loadTamilFont()` in `src/market3d.js`": [
+      {
+        "executionId": "3d69cf7c-6ebe-4797-9e74-80bdd2773738",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796133199679
+      },
+      {
+        "executionId": "ae92afa8-1dcd-4977-8f13-b60e08057fa6",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796134104492
+      },
+      {
+        "executionId": "ae92afa8-1dcd-4977-8f13-b60e08057fa6",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796134582786
+      },
+      {
+        "executionId": "3c648556-3bb0-4945-b523-85c38d4201fd",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796134952605
+      },
+      {
+        "executionId": "3c648556-3bb0-4945-b523-85c38d4201fd",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796134997571
+      }
+    ],
+    "2. Tamil Font Reliability — async font loading and sign texture refactor": [
+      {
+        "executionId": "3d69cf7c-6ebe-4797-9e74-80bdd2773738",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796133199991
+      }
+    ],
+    "3.1 Add loading indicator HTML to `src/market3d.js` and CSS to `src/style.css`": [
+      {
+        "executionId": "603872d2-f79a-4517-a618-cb9e7bcbe9ec",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796135629244
+      },
+      {
+        "executionId": "603872d2-f79a-4517-a618-cb9e7bcbe9ec",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796135986891
+      }
+    ],
+    "3.2 Add `pendingLoads` counter and `onCharacterSettled()` in `src/market3d.js`": [
+      {
+        "executionId": "603872d2-f79a-4517-a618-cb9e7bcbe9ec",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796135991647
+      }
+    ],
+    "3.3 Rewrite `loadModel` for local-first HEAD probe in `src/market3d.js`": [
+      {
+        "executionId": "603872d2-f79a-4517-a618-cb9e7bcbe9ec",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796135997835
+      }
+    ],
+    "3.4 Add `createFallbackCharacter(info)` helper in `src/market3d.js`": [
+      {
+        "executionId": "603872d2-f79a-4517-a618-cb9e7bcbe9ec",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796136003287
+      }
+    ],
+    "3.5 Update `loadMarketCharacter` success and catch paths in `src/market3d.js`": [
+      {
+        "executionId": "603872d2-f79a-4517-a618-cb9e7bcbe9ec",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796136009420
+      }
+    ],
+    "3.6 Add loading indicator cleanup to `destroyMarketScene` in `src/market3d.js`": [
+      {
+        "executionId": "603872d2-f79a-4517-a618-cb9e7bcbe9ec",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796136015018
+      }
+    ],
+    "3. Asset Reliability — loading indicator, local-first GLB probe, fallback character": [
+      {
+        "executionId": "603872d2-f79a-4517-a618-cb9e7bcbe9ec",
+        "chatSessionId": "sess_0fc620ad-b2cf-4dde-9135-186508345d83",
+        "timestamp": 1796136015342
+      }
+    ]
+  }
+}
